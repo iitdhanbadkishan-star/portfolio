@@ -22,6 +22,7 @@ import {
 import { statsData, experienceData, testimonials, faqData } from './data';
 import TopicsExplorer from './components/TopicsExplorer';
 import BookingModal from './components/BookingModal';
+import heroImage from './assets/images/math_hero_graphic_1783939666216.jpg';
 
 export default function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -254,7 +255,7 @@ export default function App() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end" id="hero-right-image">
               <div className="relative w-full max-w-sm lg:max-w-none aspect-[3/4] rounded-2xl overflow-hidden shadow-xl border border-neutral-100 bg-neutral-100">
                 <img
-                  src="/src/assets/images/math_hero_graphic_1783939666216.jpg"
+                  src={heroImage}
                   alt="Elegant mathematical geometry and calculus concepts on a blackboard"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover object-center transform hover:scale-[1.02] transition-transform duration-700"
