@@ -19,10 +19,9 @@ import {
   ArrowUpRight,
   ExternalLink
 } from 'lucide-react';
-import { statsData, experienceData, testimonials, faqData } from './data';
+import { statsData, experienceData, faqData } from './data';
 import TopicsExplorer from './components/TopicsExplorer';
 import BookingModal from './components/BookingModal';
-import heroImage from './assets/images/math_hero_graphic_1783939666216.jpg';
 
 export default function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -255,7 +254,7 @@ export default function App() {
             <div className="lg:col-span-5 flex justify-center lg:justify-end" id="hero-right-image">
               <div className="relative w-full max-w-sm lg:max-w-none aspect-[3/4] rounded-2xl overflow-hidden shadow-xl border border-neutral-100 bg-neutral-100">
                 <img
-                  src={heroImage}
+                  src="/src/assets/images/math_hero_graphic_1783939666216.jpg"
                   alt="Elegant mathematical geometry and calculus concepts on a blackboard"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover object-center transform hover:scale-[1.02] transition-transform duration-700"
@@ -337,46 +336,7 @@ export default function App() {
         </div>
       </section>
 
-      {/* 6. TESTIMONIALS SECTION */}
-      <section className="py-16 md:py-24 bg-white" id="testimonials">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mb-12" id="testimonials-header">
-            <span className="text-xs font-bold uppercase tracking-wider text-blue-600">
-              Student Stories
-            </span>
-            <h2 className="heading-serif text-3xl md:text-4xl font-medium text-neutral-900 mt-2">
-              Words from my Board achievers
-            </h2>
-          </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6" id="testimonials-grid">
-            {testimonials.map((t, idx) => (
-              <div key={idx} className="bg-neutral-50 border border-neutral-150 rounded-2xl p-6 relative flex flex-col justify-between" id={`testimonial-card-${idx}`}>
-                <div className="space-y-4">
-                  <div className="flex gap-1 text-amber-500">
-                    {[...Array(5)].map((_, i) => (
-                      <svg key={i} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-3.5 h-3.5">
-                        <path fillRule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clipRule="evenodd" />
-                      </svg>
-                    ))}
-                  </div>
-                  <p className="text-neutral-600 text-xs sm:text-sm italic leading-relaxed">
-                    "{t.text}"
-                  </p>
-                </div>
-
-                <div className="mt-6 pt-4 border-t border-neutral-200/50">
-                  <h4 className="font-bold text-neutral-900 text-xs sm:text-sm">{t.name}</h4>
-                  <p className="text-[11px] text-blue-600 font-medium">{t.class}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Subtle Horizontal Divider */}
-      <hr className="border-neutral-200/60 max-w-6xl mx-auto" />
 
       {/* 7. FAQS SECTION */}
       <section className="py-16 md:py-24 bg-[#fafafa]" id="faqs">
